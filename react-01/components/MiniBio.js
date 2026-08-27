@@ -26,7 +26,7 @@ export default function MiniBio() {
   return (
     <div style={containerStyle}>
       <Profile />
-      <p style={textStyle}>Estudante de Front-End e apaixonada por tecnologia.</p>
+      <p style={textStyle}>Estudante de Front-End com grande interesse por tecnologia, desenvolvimento web e aprendizado contínuo.</p>
     </div>
   );
 }
